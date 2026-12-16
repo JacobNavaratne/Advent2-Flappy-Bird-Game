@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://ba8r3yuya3qd3"]
+
+[ext_resource type="Texture2D" uid="uid://6m226fw3pwsd" path="res://assets/general-bkg.png" id="1_06t4h"]
+[ext_resource type="Script" uid="uid://bxykau4vx83r5" path="res://main_menu.gd" id="1_fu7sn"]
+[ext_resource type="FontFile" uid="uid://puu8he1xewtm" path="res://assets/santa_in_christmas_dafont_font.ttf" id="2_7vrkn"]
+
+[node name="MainMenu" type="Node2D" unique_id=868824783]
+script = ExtResource("1_fu7sn")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=463219432]
+modulate = Color(0.5132329, 0.5132329, 0.5132329, 1)
+position = Vector2(566.165, 325.00003)
+scale = Vector2(0.9866978, 0.97)
+texture = ExtResource("1_06t4h")
+
+[node name="Label" type="Label" parent="." unique_id=405885084]
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 405.0
+offset_top = 92.0
+offset_right = 750.0
+offset_bottom = 193.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_7vrkn")
+theme_override_font_sizes/font_size = 100
+text = "Flappy-Santa"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=697923536]
+offset_left = 504.0
+offset_top = 384.0
+offset_right = 660.0
+offset_bottom = 415.0
+theme_override_fonts/font = ExtResource("2_7vrkn")
+theme_override_font_sizes/font_size = 40
+text = "Click to Start Game"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
