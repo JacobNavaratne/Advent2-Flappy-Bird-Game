@@ -47,3 +47,7 @@ func _physics_process(delta: float) -> void:
 func die() -> void:
 	alive = false
 	died.emit()
+
+
+func _on_died() -> void:
+	pass # Replace with function body.
