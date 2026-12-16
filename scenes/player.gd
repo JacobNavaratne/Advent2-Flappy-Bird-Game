@@ -3,13 +3,13 @@ extends CharacterBody2D
 signal died
 #a signal that we can send to other nodes, or to this node- this lets the main scene know santa has crashed
 
-const SPEED = 250.0
+const SPEED = 200.0
 #how fast santa flies forwards. change me!!
 
-const GRAVITY = 1500.0
+const GRAVITY = 1600.0
 #how strongly santa gets pulled down
 
-const FLAP_STRENGTH = -500.0
+const FLAP_STRENGTH = -350.0
 #negative because UP is negative y in godot (i know, it's weird)
 
 var started = false
