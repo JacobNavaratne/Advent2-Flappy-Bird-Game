@@ -1,5 +1,8 @@
 # Advent2-Flappy Bird Game
-game for advent day 2
+
+Click the start button to play! Once the game is open, it won't start until you click the spacebar or use the cursor! Once you start, move through the icicles, jumping to get the highest score! You can click to reset! 
+
+Play it [here](https://jacobnavaratne.itch.io/flappy-santa/)
 
 ## Credits
 
