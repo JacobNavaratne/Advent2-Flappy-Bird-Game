@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://qgprijhh7ik3"]
 
-[ext_resource type="Texture2D" uid="uid://bcm12j6cgxmsm" path="res://icon.svg" id="1_3vyb7"]
 [ext_resource type="Script" uid="uid://dvo5wguwut5p4" path="res://scenes/player.gd" id="1_g2els"]
+[ext_resource type="Texture2D" uid="uid://bn3nqi8o2fk10" path="res://assets/santa.png" id="2_g2els"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ht1xr"]
-size = Vector2(72, 68)
+size = Vector2(52, 60)
 
 [node name="Node2D" type="Node2D" unique_id=1908659817]
 
@@ -14,11 +14,11 @@ script = ExtResource("1_g2els")
 
 [node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=963868608]
 position = Vector2(64, 64)
-scale = Vector2(0.75, 0.75)
-texture = ExtResource("1_3vyb7")
+scale = Vector2(2.2, 2.2)
+texture = ExtResource("2_g2els")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=497741949]
-position = Vector2(64, 62)
+position = Vector2(42, 47)
 shape = SubResource("RectangleShape2D_ht1xr")
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=55667335]
