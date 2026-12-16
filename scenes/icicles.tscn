@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://day4weq0t287"]
 
 [ext_resource type="Script" uid="uid://cmfyycnf5g2wi" path="res://scenes/icicles.gd" id="1_b3tem"]
-[ext_resource type="Texture2D" uid="uid://bcm12j6cgxmsm" path="res://icon.svg" id="2_nj241"]
+[ext_resource type="Texture2D" uid="uid://twup15smk1sl" path="res://assets/icicle.png" id="2_nj241"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ht1xr"]
 size = Vector2(64, 400)
@@ -16,7 +16,7 @@ script = ExtResource("1_b3tem")
 position = Vector2(0, -310)
 
 [node name="Sprite2D" type="Sprite2D" parent="TopIcicle" unique_id=450404234]
-scale = Vector2(0.5, 3.125)
+scale = Vector2(2, 2)
 texture = ExtResource("2_nj241")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="TopIcicle" unique_id=1515431303]
@@ -26,7 +26,7 @@ shape = SubResource("RectangleShape2D_ht1xr")
 position = Vector2(0, 310)
 
 [node name="Sprite2D" type="Sprite2D" parent="BottomIcicle" unique_id=556822450]
-scale = Vector2(0.5, 3.125)
+scale = Vector2(2, 2)
 texture = ExtResource("2_nj241")
 flip_v = true
 

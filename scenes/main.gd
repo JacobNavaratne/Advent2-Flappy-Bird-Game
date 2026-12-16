@@ -14,7 +14,7 @@ var score = 0 #NEW
 var game_over = false #NEW
 var can_restart = false #NEW
 
-@onready var player = $Player
+@onready var player = $Player/Player
 @onready var borders = $Borders
 @onready var score_label = $UI/ScoreLabel #NEW
 @onready var message_label = $UI/MessageLabel #NEW
